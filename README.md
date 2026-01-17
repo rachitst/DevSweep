@@ -242,3 +242,10 @@ actions were performed or skipped.
 
 - Adding support for cleaning Maven/Gradle build artifacts.
 - Automated scheduling via CRON/Task Scheduler.
+
+---
+
+## License
+
+This project is licensed under the terms of the [MIT License](LICENSE).
+
